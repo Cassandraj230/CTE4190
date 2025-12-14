@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CJ Crochet Shop</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ===== Header ===== */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 20px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #c47ac0; /* crochet pink */
+    }
+
+    .icons {
+      font-size: 22px;
+      display: flex;
+      gap: 20px;
+      cursor: pointer;
+    }
+
+    /* ===== Page Content ===== */
+    .container {
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 32px;
+      color: #333;
+    }
+
+    .brand {
+      color: #c47ac0;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #777;
+      margin-top: 6px;
+    }
+
+    .underline {
+      width: 80px;
+      height: 3px;
+      background: #c47ac0;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    /* ===== Product Grid ===== */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    /* ===== Product Card ===== */
+    .card {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 15px;
+      background: #fff;
+    }
+
+    .card h2 {
+      font-size: 18px;
+      margin: 0 0 8px;
+      color: #333;
+    }
+
+    .category {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 10px;
+    }
+
+    .details {
+      font-size: 14px;
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+
+    .price {
+      font-size: 16px;
+      font-weight: bold;
+      color: #222;
+      margin-bottom: 5px;
+    }
+
+    .inventory {
+      font-size: 13px;
+      color: #444;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== Header Bar ===== -->
+  <header>
+    <div class="logo">CJ Crochet</div>
+    <div class="icons">
+      <span title="Menu">☰</span>
+      <span title="Cart">🛒</span>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <h1>
+      <span class="brand">CJ Crochet</span><br>
+      Products for Sale
+      <div class="underline"></div>
+      <div class="subtitle">Handmade • Cozy • One of a kind</div>
+    </h1>
+
+    <div class="grid">
+
+      <div class="card">
+        <h2>Classic Beanie Hat</h2>
+        <div class="category">Hat</div>
+        <div class="details">
+          Material: Acrylic<br>
+          Color: Red<br>
+          Size: Adult M
+        </div>
+        <div class="price">$15.00</div>
+        <div class="inventory">In stock: 12</div>
+      </div>
+
+      <div class="card">
+        <h2>Slouchy Beanie</h2>
+        <div class="category">Hat</div>
+        <div class="details">
+          Material: Wool Blend<br>
+          Color: Pink<br>
+          Size: Adult L
+        </div>
+        <div class="price">$18.00</div>
+        <div class="inventory">In stock: 8</div>
+      </div>
+
+      <div class="card">
+        <h2>Long Winter Scarf</h2>
+        <div class="category">Scarf</div>
+        <div class="details">
+          Material: Acrylic<br>
+          Color: Red<br>
+          Size: 60 in.
+        </div>
+        <div class="price">$22.00</div>
+        <div class="inventory">In stock: 10</div>
+      </div>
+
+      <div class="card">
+        <h2>Infinity Scarf</h2>
+        <div class="category">Scarf</div>
+        <div class="details">
+          Material: Cotton<br>
+          Color: Navy Blue<br>
+          Size: 50 in. loop
+        </div>
+        <div class="price">$20.00</div>
+        <div class="inventory">In stock: 15</div>
+      </div>
+
+      <div class="card">
+        <h2>Baby Blanket</h2>
+        <div class="category">Blanket</div>
+        <div class="details">
+          Material: Cotton Blend<br>
+          Color: Pink<br>
+          Size: 36 × 36 in.
+        </div>
+        <div class="price">$40.00</div>
+        <div class="inventory">In stock: 7</div>
+      </div>
+
+      <div class="card">
+        <h2>Throw Blanket</h2>
+        <div class="category">Blanket</div>
+        <div class="details">
+          Material: Acrylic<br>
+          Color: Forest Green<br>
+          Size: 50 × 60 in.
+        </div>
+        <div class="price">$55.00</div>
+        <div class="inventory">In stock: 3</div>
+      </div>
+
+      <div class="card">
+        <h2>Amigurumi Bunny</h2>
+        <div class="category">Kid Toy</div>
+        <div class="details">
+          Material: Cotton<br>
+          Color: White<br>
+          Size: 8 in.
+        </div>
+        <div class="price">$12.00</div>
+        <div class="inventory">In stock: 20</div>
+      </div>
+
+      <div class="card">
+        <h2>Amigurumi Cat</h2>
+        <div class="category">Kid Toy</div>
+        <div class="details">
+          Material: Acrylic<br>
+          Color: Orange<br>
+          Size: 10 in.
+        </div>
+        <div class="price">$14.00</div>
+        <div class="inventory">In stock: 18</div>
+      </div>
+
+      <div class="card">
+        <h2>Crochet Tote Bag</h2>
+        <div class="category">Bag</div>
+        <div class="details">
+          Material: Cotton<br>
+          Color: Natural<br>
+          Size: Large
+        </div>
+        <div class="price">$28.00</div>
+        <div class="inventory">In stock: 7</div>
+      </div>
+
+      <div class="card">
+        <h2>Clutch Purse</h2>
+        <div class="category">Bag</div>
+        <div class="details">
+          Material: Wool<br>
+          Color: Black<br>
+          Size: Small
+        </div>
+        <div class="price">$24.00</div>
+        <div class="inventory">In stock: 9</div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
